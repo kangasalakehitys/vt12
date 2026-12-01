@@ -46,13 +46,13 @@ a { color: var(--navy); }
    jolloin leveät ja korkeat logot saavat saman pinta-alan. */
 .partners { background: #fff; border-bottom: 1px solid var(--line); }
 .partners__list { list-style: none; margin: 0 auto; max-width: 1400px; padding-top: 14px; padding-bottom: 14px;
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 12px; align-items: center; justify-items: center; --base: 62px; }
-.partners__list li { height: 44px; min-width: 0; width: 100%; display: flex; align-items: center; justify-content: center; }
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 14px var(--gap); --cols: 3; --gap: 12px; --base: 62px; }
+.partners__list li { height: 44px; min-width: 0; flex: 0 0 calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols)); display: flex; align-items: center; justify-content: center; }
 .partners__list a { display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; padding: 4px; border-radius: var(--radius); }
 .partners__list img { height: min(100%, calc(var(--base) * var(--s, .5))); width: auto; max-width: 100%; object-fit: contain; transition: transform .15s; }
 .partners__list a:hover img, .partners__list a:focus-visible img { transform: scale(1.06); }
 @media (min-width: 960px) {
-  .partners__list { grid-template-columns: repeat(6, 1fr); gap: 24px; --base: 84px; }
+  .partners__list { flex-wrap: nowrap; --cols: 7; --gap: 16px; --base: 84px; }
   .partners__list li { height: 56px; }
 }
 
@@ -327,6 +327,7 @@ input[type=range] { width: 100%; accent-color: var(--red); height: 28px; }
   .sim__legend { font-size: 8.5pt; }
   .share { display: none !important; }
   .wrap, .wrap--wide { max-width: none; padding: 0 4mm; }
+  .partners__list { --cols: 4; padding-bottom: 4mm; }
   .table th, .table td { padding: 5pt 10pt; }
   .table-wrap { padding: 0 2mm; }
   .bigstat, .stats li, .card { padding: 6mm; }

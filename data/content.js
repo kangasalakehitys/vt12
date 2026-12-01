@@ -17,7 +17,8 @@
       { name: 'Pälkäneen kunta', url: 'https://www.palkane.fi/', logo: 'assets/logos/partners/palkane.png', ar: 4.94 },
       { name: 'Pirkanmaan liitto', url: 'https://www.pirkanmaa.fi/', logo: 'assets/logos/partners/pirkanmaa.png', ar: 5.41 },
       { name: 'Tampereen kauppakamari', url: 'https://tampereenkauppakamari.fi/', logo: 'assets/logos/partners/tampereen-kauppakamari.png', ar: 4.03 },
-      { name: 'Business Kangasala', url: 'https://www.businesskangasala.fi/', logo: 'assets/logos/partners/business-kangasala.png', ar: 2.63 }
+      { name: 'Business Kangasala', url: 'https://www.businesskangasala.fi/', logo: 'assets/logos/partners/business-kangasala.png', ar: 2.63 },
+      { name: 'Pirkanmaan Yrittäjät', url: 'https://www.yrittajat.fi/aluejarjestot/pirkanmaan-yrittajat/', logo: 'assets/logos/partners/yrittajat-pirkanmaa.png', ar: 2.96 }
     ],
 
     hero: {
